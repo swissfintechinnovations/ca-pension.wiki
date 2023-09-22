@@ -1,0 +1,10 @@
+![SFTI_Banner](https://user-images.githubusercontent.com/116151702/232762217-ac254483-0d25-4234-857b-376ff8dbb1e7.png)
+![ca-bvg](https://github.com/swissfintechinnovations/ca-bvg/assets/116151702/e8c6a9e8-89ab-4bed-b85e-1500865c87d6)
+
+
+***
+
+Welcome to the ca-bvg wiki! Please use the **menu to the right** to navigate through the available content.
+
+
+Important notice: The **Common Implementation Guidelines** links point to resources stored at an overarching wiki, so don't be confused when the menu to the right changes as soon as you klick one of the mentioned links. 
