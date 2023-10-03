@@ -1,1 +1,1 @@
-SFTI | ca-bvg
+SFTI | ca-pension
