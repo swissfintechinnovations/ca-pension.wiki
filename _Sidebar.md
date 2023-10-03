@@ -1,5 +1,5 @@
 **Wiki**
-- [Home](https://github.com/swissfintechinnovations/ca-bvg/wiki)
+- [Home](https://github.com/swissfintechinnovations/ca-pension/wiki)
 
 **API specific Information**
 - tbd
