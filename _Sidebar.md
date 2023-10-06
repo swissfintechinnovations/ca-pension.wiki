@@ -2,7 +2,11 @@
 - [Home](https://github.com/swissfintechinnovations/ca-pension/wiki)
 
 **API specific Information**
-- tbd
+- [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
+- [API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/API-Description)
+- [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
+- [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
+- [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
 
 **Version Management**
 - Release Workflow?
