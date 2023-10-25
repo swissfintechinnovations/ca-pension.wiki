@@ -2,10 +2,10 @@
 For the authentication of the user with his pension fund and the granting of consent for data access, there is a standardised process that is to be implemented by the common API applications.
 
 To retrieve data from a pension fund, a typical common API pension app needs to implement four steps:
-* Pension Fund Selection: A list of pension funds is presented, and the user picks his/her pension fund.
-* Authentication: The pension fund presents a login page, and the user provides the credentials for his/her pension fund account.
-* Consent Granting: The pension fund presents a page asking for the user's consent (app is allowed to access user's pension fund data), and the user grants the consent.
-* Data Access: The app retrieves pension fund data and displays it to the user.
+* **Pension Fund Selection**: A list of pension funds is presented, and the user picks his/her pension fund.
+* **Authentication**: The pension fund presents a login page, and the user provides the credentials for his/her pension fund account.
+* **Consent Granting**: The pension fund presents a page asking for the user's consent (app is allowed to access user's pension fund data), and the user grants the consent.
+* **Data Access**: The app retrieves pension fund data and displays it to the user.
 
 The UI flow is controlled by the app even though the UI for step 2 and 3 and implemented by the pension fund.
 ![consent granting UI flow](https://api-spec-dot-acrea-openpk.appspot.com/images/consent_granting.png)
@@ -72,3 +72,38 @@ In JSON, it look like the folowing:
 The fund ID can be stored indefinitely. The other attributes should be regularly refreshed by retrieving the latest data from the directory service.
 
 This part of the flow is only required on the first use. On subsequent uses of the app, the stored data can be used.
+
+### Authentication
+
+The authentication flow is mainly controlled by the pension fund's IdP. It must be run in a browser or web view. It starts by opening the authorization URL. Then the IdP takes control. It may show several HTML pages to the user for entering the username, entering the password, requesting a second factor etc. When the user interaction has been completed, the previously provided redirect URI is opened to hand control back to the application and to pass an authorization code. Using the authorization code and the client secret, the application can then retrieve the access token from the IdP.
+
+This flow is a standard OpenID Connect / OAuth 2.0 flow and therefore not described in detail here. The IdPs currently support two flow variants:
+
+* Authorization Code Flow
+* Authorization Code Flow with PKCE
+
+The required URLs are provided by the directory service. There are two options:
+
+* **OpenID Connect** (recommended): Use the IdP issuer (identityProvider element, e.g. https://iam.openpk.acrea.com/auth/realms/pensionfund) to configure a OpenID Connect library. Based on this issuer URL, the library will query the OIDC configuration (e.g. https://iam.openpk.acrea.com/auth/realms/pensionfund/.well-known/openid-configuration), which provides the URLs to endpoints, certificates etc.
+
+* **OAuth 2.0**: Use the authorizeUrl attribute to start the flow and the tokenEndpoint attribute to retrieve the access token.
+
+This part of the flow is always needed unless refresh tokens are used. Refresh tokens are also part of OpenID Connect and OAuth 2.0 and documented in the respective standards.
+
+Note:
+* If the authentication flow is executed several times within a few minutes and from the same browser, the IdP might regard the user as already logged in and immediately hand back the control to the application without showing any web pages to the user.
+* The authentication flow cannot be run in an IFRAME. Most IdPs will prevent this for security reasons.
+
+### Consent Granting
+The consent granting flow is similar to the authentication flow in that it is run in a browser or web view, shows HTML pages to the user and finally hands back control to the application by opening a previously specified redirect URI.
+
+To initiate it, the _grantURL_ (provided by the directory service) is opened with the following additional query parameters:
+| Parameter | Required | Purpose |
+| --------- | -------- | ------- |
+| redirect_uri | Required | The URL to open at the end of the consent granting to pass control back to the application |
+| client_name | Optional | The application name (displayed when asking for consent). Ignored in a fully productive setup. |
+
+When the consent granting is complete, the provided redirect URL is opened to pass control back to the application. An additional query parameter is appended to the URL:
+| Parameter | Value |
+| --------- | ----- |
+| result | `success` if the user has granted the consent, fail if the user has cancelled the flow |
