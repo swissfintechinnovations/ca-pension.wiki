@@ -31,7 +31,7 @@ To initiate and complete the authentication flow, the app needs a _client ID_ an
 
 Whenever the app requests pension fund data, the request is executed on behalf of a single insured person. In order to access data from several persons (e.g. for a couple or for offline batch processing), seperate access tokens (and possibly request tokens) are needed.
 
-In an OIDC setup, the consent granting step is often integrated into the authentication flow. No so for OpenPK. It's a separate flow that must be initiated after the authentication flow has been completed.
+In an OIDC setup, the consent granting step is often integrated into the authentication flow. No so for Pension Common API. It's a separate flow that must be initiated after the authentication flow has been completed.
 
 The entire flow is shown in the diagram below and described in detail in the following chapters.
 ![Flow](https://api-spec-dot-acrea-openpk.appspot.com/images/first_use_flow.png)
@@ -151,6 +151,6 @@ Several tools exist that can take the YAML file of an API and generate the clien
 
 1. Initially, skip the pension fund selection. Instead, pick a single pension fund from https://directory-dot-acrea-openpk.appspot.com/v1/pension-funds and work with it until the other steps have been successfully implemented. Then implement the pension fund selection.
 2. For the authentication, use a tried and tested OpenID Connect client for your programming language and framework, e.g. from the list on https://openid.net/developers/certified/. Don't try to implement it yourself.
-3. For single page apps (UI is implemented in Javascript running in the user's browser) and for mobile apps, use the Authorization Code Flow with PKCE. That way, the app can retrieve and use the access token directly. For apps with an extensive backend or with server-side HTML rendering, the Authorization Code Flow (without PKCE) can be used. It is more secure and supports refresh tokens for offline access. But the backend will have to make the OpenPK API requests on behalf of the client application.
+3. For single page apps (UI is implemented in Javascript running in the user's browser) and for mobile apps, use the Authorization Code Flow with PKCE. That way, the app can retrieve and use the access token directly. For apps with an extensive backend or with server-side HTML rendering, the Authorization Code Flow (without PKCE) can be used. It is more secure and supports refresh tokens for offline access. But the backend will have to make the Pension Common API requests on behalf of the client application.
 4. Initially, don't implement the consent granting. Instead, have the user visit the consent granting UI in advance (see URLs for Consent Management UI). It is a one-time action for the user.
 5. Use a generator to generate the code for the API access (e.g. https://github.com/OpenAPITools/openapi-generator).
