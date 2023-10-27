@@ -1,8 +1,9 @@
 # Structure of the APIs
 The APIs offered are structured into blocks as shown in the following figure. These blocks are developed independently and can be implemented individually by the pension fund.
-![API structure](https://images.squarespace-cdn.com/content/v1/5db70eef2b1819780077f306/1572940806599-3LXOM8Z9WNID9PDCLA1Z/API+Structure.png?format=2500w)
+![API Structure](https://github.com/swissfintechinnovations/ca-pension/assets/116151702/d72f3378-4c5a-436b-ae57-484a54dae1af)
 
 ## Consent API
+
 With the Consent API, an application queries for which data the user has given access rights.
 
 ## Policies API
