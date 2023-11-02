@@ -8,7 +8,7 @@ To retrieve data from a pension fund, a typical common API pension app needs to 
 4. **Data Access**: The app retrieves pension fund data and displays it to the user.
 
 The UI flow is controlled by the app even though the UI for step 2 and 3 and implemented by the pension fund.
-![consent granting UI flow](https://api-spec-dot-acrea-openpk.appspot.com/images/consent_granting.png)
+![consent granting UI flow](https://github.com/swissfintechinnovations/ca-pension/assets/145990118/ca961947-2ffd-40f5-b03a-359e46923687)
 
 The app will likely save the selected pension fund, and the granted consent is saved by the pension fund. So on subsequent uses of the app, these steps are no longer needed.
 
@@ -34,7 +34,7 @@ Whenever the app requests pension fund data, the request is executed on behalf o
 In an OIDC setup, the consent granting step is often integrated into the authentication flow. No so for Pension Common API. It's a separate flow that must be initiated after the authentication flow has been completed.
 
 The entire flow is shown in the diagram below and described in detail in the following chapters.
-![Flow](https://api-spec-dot-acrea-openpk.appspot.com/images/first_use_flow.png)
+![Flow](https://github.com/swissfintechinnovations/ca-pension/assets/145990118/f8d2daf5-1479-4fea-a098-252a154016ff)
 
 ### Pension Fund Selection
 
