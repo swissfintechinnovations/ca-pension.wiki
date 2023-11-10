@@ -9,12 +9,8 @@
 - [Workflows](https://github.com/swissfintechinnovations/ca-pension/wiki/Workflows)
 
 **Version Management**
-- Release Workflow?
-<!--
-- [Version Management](https://github.com/swissfintechinnovations/ca-card/wiki/Release-Management)
-- [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
-- [Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Roadmap)
--->
+- [Planning](https://github.com/swissfintechinnovations/ca-pension/wiki/Planning)
+- [Roadmap](https://github.com/swissfintechinnovations/ca-pension/wiki/Roadmap)
 
 **Common Implementation Guidelines**
 - [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
