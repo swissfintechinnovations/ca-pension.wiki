@@ -1,4 +1,3 @@
-# [Introduction](https://github.com/swissfintechinnovations/ca-pension/wiki/API-Description#introduction)
 SFTI’s Pension common-API raises the efficiency in the pension ecosystem. The vision is to open up the data silos of the pension funds and thereby improve pension planning in Switzerland:
 * Openness: Pension fund data is accessible - with the consent of the insured - for a variety of applications.
 * Simplicity: Each person can easily get an overview of his or her own pension plan and easily make possible adjustments.
@@ -14,5 +13,5 @@ This lays the foundation for an ecosystem of insured persons, pension funds, emp
 * An insurance company queries the risk benefits (death, etc.) of the pension fund - with the prior consent of the insured person - in order to identify gaps and make tailored offers.
 * An SME introduces new HR software that automatically reports employee mutations to the pension fund in quasi real-time via the standardized interface.
 
-# [Guidelines](https://github.com/swissfintechinnovations/ca-pension/wiki/API-Description#guidelines)
+# [Guidelines](https://github.com/swissfintechinnovations/ca-pension/wiki/Introduction#guidelines)
 We offer guidelines to improve and uniform our coding and documentation style. Please read them carefully. You can find our guidelines on the [project toplevel Wiki](https://github.com/swissfintechinnovations/.github/wiki) (swissfintechinnovations/.github).
