@@ -12,9 +12,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ### Release v0.8.0
 
-We are excited to announce the first release of the SFTI Common API - Open Pension API, Version 0.8.0, marking a significant milestone in our journey towards enhancing digital pension data accessibility in Switzerland. This release builds upon the foundational work of SFTI’s OpenPK working group and the initial API definition by the SFTI member company Acrea. With this release, the initial API definition is fully transitioned to SFTI Common API.
-
-As we launch this new chapter on our dedicated GitHub repository, please note that the original OpenPK repository will be decommissioned. The new version does not introduce new features, it incorporates minor adjustments adhering to the SFTI Common API formatting and coding standards (i.e. only minor and no breaking changes). We look forward to your valuable feedback and collaboration in shaping the future of Open Pension in Switzerland.
+We are excited to announce the first release of the SFTI Common API - Open Pension API, Version 0.8.0, marking a significant milestone in our journey towards enhancing digital pension data accessibility in Switzerland. This release builds upon the foundational work of SFTI’s OpenPK working group and the initial API definition by the SFTI member company Acrea. With this release, the initial API definition is fully transitioned to SFTI Common API. As we launch this new chapter on our dedicated GitHub repository, please note that the original OpenPK repository will be decommissioned. The new version does not introduce new features, it incorporates minor adjustments adhering to the SFTI Common API formatting and coding standards (i.e. only minor and no breaking changes). We look forward to your valuable feedback and collaboration in shaping the future of Open Pension in Switzerland.
 
 - add specifications
 - add lint workflow
