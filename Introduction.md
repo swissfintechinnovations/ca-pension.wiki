@@ -13,5 +13,5 @@ This lays the foundation for an ecosystem of insured persons, pension funds, emp
 * An insurance company queries the risk benefits (death, etc.) of the pension fund - with the prior consent of the insured person - in order to identify gaps and make tailored offers.
 * An SME introduces new HR software that automatically reports employee mutations to the pension fund in quasi real-time via the standardized interface.
 
-# [Guidelines](https://github.com/swissfintechinnovations/ca-pension/wiki/Introduction#guidelines)
+## Guidelines
 We offer guidelines to improve and uniform our coding and documentation style. Please read them carefully. You can find our guidelines on the [project toplevel Wiki](https://github.com/swissfintechinnovations/.github/wiki) (swissfintechinnovations/.github).
