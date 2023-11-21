@@ -2,9 +2,9 @@
 - [Home](https://github.com/swissfintechinnovations/ca-pension/wiki)
 
 **API specific Information**
+- [API Overview](https://github.com/swissfintechinnovations/ca-pension/wiki/Overview)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-pension/wiki/Swagger-Editor)
 - [API Description](https://github.com/swissfintechinnovations/ca-pension/wiki/API-Description)
-- [Overview](https://github.com/swissfintechinnovations/ca-pension/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-pension/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-pension/wiki/Workflows)
 
