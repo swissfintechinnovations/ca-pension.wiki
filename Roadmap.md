@@ -2,10 +2,27 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ---
 
-## 2023
+## 2024
 
-<!-- ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
-(Example) -->
+- v1.0.0 - 3. Jun 24 : first major release
+
+### Release v1.0.0
+
+This is the first major release of the SFTI pension API. It brings several new objects including a pension statement response optimized for QR code wrapping. Note that the simplified structure of the API and adherence to the new SFTI naming conventions come at the cost of several breaking changes.
+
+- Added pensions statement object pensionStatementBasic
+- Introducing new endpoint for compact JSON of pensionStatementBasic for QR code wrapping
+- Adding employer object to insuredPerson
+- Adding object pensionProvider
+- Extending interestRates object to also include rates for purchase calculations
+- Improving structure of riskBenefits regarding lump sum benefits
+- Merging policies.yaml, purchases.yaml and transactions.yaml into pension.yaml
+- Adding example values
+- Adopted new SFTI naming convention
+- Migrating from OpenAPI specification v3.0.1 to v3.1.0
+
+
+## 2023
 
 - v0.8.0 - 21. Nov 23 : initial release
 
