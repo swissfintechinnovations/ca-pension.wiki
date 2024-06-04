@@ -4,7 +4,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2024
 
-- v1.0.0 - 3. Jun 24 : first major release
+- v1.0.0 - 4. Jun 24 : first major release
 
 ### Release v1.0.0
 
