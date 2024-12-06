@@ -8,7 +8,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ### Release v1.1.0
 
-This release is taking up inputs from field pilots of qr code use cases. The change proposals to the compact statement were by bvg-digital.
+This release is taking up inputs from field pilots of qr code use cases. The change proposals to the compact statement were reviewed by bvg-digital.
 
 - Adding creation timestamps to pension statement objects
 - Reclassification of required/optional attributes
