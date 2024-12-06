@@ -17,6 +17,7 @@ This release is taking up inputs from field pilots of qr code use cases. The cha
 - Moving definition of PensionStatementCompact from paths to components
 - Adding contributing guidelines
 
+
 ##
 
 - v1.0.0 - 4. Jun 24 : first major release
