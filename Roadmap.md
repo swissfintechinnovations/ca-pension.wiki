@@ -4,6 +4,19 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2024
 
+- v1.1.0 - 6. Dec 24 : minor release with improvements on compact pension statement
+
+### Release v1.1.0
+
+This release is taking up inputs from field pilots of qr code use cases. The change proposals to the compact statement were by bvg-digital.
+
+- Adding creation timestamps to pension statement objects
+- Reclassification of required/optional attributes
+- Removal of all optional attributes from the compact pension statement
+- Renaming resource statement-for-qr-code to compact-statements
+- Moving definition of PensionStatementCompact from paths to components
+- Adding contributing guidelines
+
 - v1.0.0 - 4. Jun 24 : first major release
 
 ### Release v1.0.0
