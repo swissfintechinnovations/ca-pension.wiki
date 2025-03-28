@@ -4,15 +4,26 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2025
 
-- v2.0.0 - 28. Mar 25 : second major release with xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- v2.0.0 - 28. Mar 25 : second major release with streamlined scope
 
 ### Release v2.0.0
 
-This release is xyz.
+This release restructures and streamlines the pension API. It introduces a discovery endpoint for insured persons and removes unused and sensitive endpoints.
 
-- x
-- y
-- z
+- Removed definitions of Directory API and Consent API
+- Removed purchase endpoints
+- Removed sensitive components disabilityDegree and healthReservations
+- Security changed to OAuth2
+- Introduced the insured-persons discovery endpoint
+- Renamed PensionStatementBasic to PensionStatement
+- Added plan endpoint
+- Added a contractType field for pension plans
+- Added details about the previous year’s retirement capital development
+- Added a field for the total amount available to pledge as collateral
+- Aligned simulations with PensionStatements
+- Introduced common sub‐schema PersonalPensionDetails for both PensionStatement and Policy
+- Simplified structure for PensionStatementCompact properties and shortened its name to Psc
+- Complied with SFTI naming conventions 2.0 and introduction of source file split "redocly bundle"
 
 
 ## 2024
