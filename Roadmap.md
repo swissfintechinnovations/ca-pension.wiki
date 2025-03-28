@@ -2,6 +2,19 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ---
 
+## 2025
+
+- v2.0.0 - 28. Mar 25 : second major release with xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+### Release v2.0.0
+
+This release is xyz.
+
+- x
+- y
+- z
+
+
 ## 2024
 
 - v1.1.0 - 6. Dec 24 : minor release with improvements on compact pension statement
@@ -41,7 +54,6 @@ This is the first major release of the SFTI pension API. It brings several new o
 ## 2023
 
 - v0.8.0 - 21. Nov 23 : initial release
-
 
 ### Release v0.8.0
 
