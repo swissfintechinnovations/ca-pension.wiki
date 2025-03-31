@@ -5,7 +5,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2025
 
-- v2.0.0 - 28. Mar 25 : second major release with streamlined scope
+- v2.0.0 - 31. Mar 25 : second major release with streamlined scope
 
 ### Release v2.0.0
 
