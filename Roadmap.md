@@ -24,7 +24,7 @@ This release restructures and streamlines the pension API. It introduces a disco
 - Aligned simulations with PensionStatements
 - Introduced common sub‐schema PersonalPensionDetails for both PensionStatement and Policy
 - Simplified structure for PensionStatementCompact properties and shortened its name to Psc
-- Complied with SFTI naming conventions 2.0 and introduction of source file split "redocly bundle"
+- Complied with SFTI naming conventions 2.0 and introduction of source file split redocly bundle
 
 
 ## 2024
