@@ -5,6 +5,21 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2025
 
+- v2.1.0 - 12. May 25 : minor release with small fixes and updated contributing guidelines
+
+### Release v2.1.0
+
+This release is taking up inputs from field pilots. It also updates the contributing guidelines to be in line with the other common APIs.
+
+- Some changes in required vs. optional
+- Get statements as get not post
+- Fixed typo in schema definition homeOwnershipWithdrawals
+- Updating contributing guidelines
+- And some small fixes and additional description texts
+
+
+##
+
 - v2.0.0 - 31. Mar 25 : second major release with streamlined scope
 
 ### Release v2.0.0
