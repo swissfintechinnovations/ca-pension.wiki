@@ -5,9 +5,9 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2025
 
-- v2.1.0 - 12. May 25 : minor release with small fixes and updated contributing guidelines
+- v3.0.0 - 12. May 25 : major release with small but breaking fixes and updated contributing guidelines
 
-### Release v2.1.0
+### Release v3.0.0
 
 This release is taking up inputs from field pilots. It also updates the contributing guidelines to be in line with the other common APIs.
 
