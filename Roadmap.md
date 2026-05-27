@@ -3,6 +3,20 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ---
 
 
+## 2026
+
+- v4.0.0 - 27. May 26 : major release with breaking changes in Psc and new schemas Psmicro, Psc3A and PscVb.
+
+### Release v4.0.0
+
+This release is taking up inputs from field pilots. It introduces a new pension statement micro schema for special use cases like direct links to pension dashboards. It is also introducing the new schemas for pension statements 3a and vested benefits elaborated together with VVS. And it introduces a first version of AGENTS.md.
+
+- Changes to existing compact statement pension: removing PersonId, adding BirthYearMonth, EmployerInternalId and ProviderId. Improving description for benefit projections.
+- Adding schema for pension statement micro. A temporary and highly reduced pension statement containing only key attributes for an anonymous and quick overview. This schema is strictly temporary and not part of the target architecture.
+- Adding new compact statements for vested benefits & 3a.
+- Added an AI agent instruction .md file.
+
+
 ## 2025
 
 - v3.0.0 - 12. May 25 : major release with small but breaking fixes and updated contributing guidelines
