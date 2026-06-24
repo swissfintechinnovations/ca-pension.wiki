@@ -5,6 +5,19 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ## 2026
 
+- v4.1.0 - 25. June 26 : minor release adding the new schema PsPensionAndLumpSum.
+
+### Release v4.1.0
+
+This release adds a new schema for a minimal financial analysis concerning pension and lump sum.
+
+- Adding schema PsPensionAndLumpSum
+- Extract some definitions in separated schemas to avoid redundant definitions
+- Clarify RegularPurchaseMaxAmount description
+
+
+##
+
 - v4.0.0 - 27. May 26 : major release with breaking changes in Psc and new schemas Psmicro, Psc3A and PscVb.
 
 ### Release v4.0.0
