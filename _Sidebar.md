@@ -9,7 +9,6 @@
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-pension/wiki/Swagger-Editor)
 
 **Version Management**
-- [Planning](https://github.com/swissfintechinnovations/ca-pension/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-pension/wiki/Roadmap)
 
 **Common Implementation Guidelines**
