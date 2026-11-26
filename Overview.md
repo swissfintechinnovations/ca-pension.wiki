@@ -1,10 +1,10 @@
-# Structure of the APIs
-The APIs offered are structured into blocks as shown in the following figure. These blocks are developed independently and can be implemented individually by the pension fund.
+# Structure of the involved APIs
+The involved APIs are structured into blocks as shown in the following figure. These blocks are developed independently and can be implemented individually by the pension fund (or its service provider). CA-Pension only defines the Pension API.
 
 ![API Structure](https://github.com/swissfintechinnovations/ca-pension/assets/145990118/440ecc75-1bf3-4936-908b-3e8f8440a0c2)
 
 ## Pension API
-The Pension API can be used to query information about the insured person, the pension statement and the insurance policy. In addition, pension statements can be generated as PDF files or already generated ones can be downloaded. The API further allows to simulate the effects of a voluntary purchase into the pension fund and to start a purchase. Finally account transactions of the retirement assets of a policy can be retrieved.
+The Pension API can be used to query information about the insured person, the pension statement, the insurance policy and pension plans. In addition, pension statements can be generated as PDF files or already generated ones can be downloaded. The API further allows to simulate the effects of salary changes and of a voluntary purchase into the pension fund. Finally account transactions of the retirement assets of a policy can be retrieved.
 
 ## Consent API
 With the Consent API, an application queries for which data the user has given access rights.
