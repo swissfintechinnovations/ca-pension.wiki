@@ -1,3 +1,9 @@
+> ⚠️ **Outdated content** ⚠️
+>
+> **This page is outdated:** The pension ecosystem in Switzerland has not yet agreed on how the data exchange will be organized. The information on this page represent an early draft from 2022. It can be used or dismissed as starting point once the governance for the ecosystem data exchange setup has been decided.
+
+---
+
 ## Authentication and Consent Granting Procedure
 For the authentication of the user with his pension fund and the granting of consent for data access, there is a standardised process that is to be implemented by the common API applications.
 
